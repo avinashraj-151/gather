@@ -4,7 +4,7 @@ A no-code platform where organizations create events, design a landing page for 
 
 Built for the Addon Shareware Private Limited take-home assignment.
 
-- **Live demo:** _add your Vercel URL here_
+- **Live demo:** https://gather-orcin.vercel.app
 - **Demo video:** _add your video link here_
 
 ## Contents
