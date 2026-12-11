@@ -87,7 +87,7 @@ Copy `.env.example` to `.env.local`. **Never commit `.env.local`.** `.gitignore`
 |---|---|---|
 | Organization (demo) | `_fill in_` | `_fill in_` |
 
-- **Published demo event:** `/event/<your-slug>` and `/event/<your-slug>/register`
+- **Published demo event:** https://gather-orcin.vercel.app/event/qa-hack-night-2027 (register at `/event/qa-hack-night-2027/register`)
 - Visitors don't need an account to register.
 
 ## Database schema
